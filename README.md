@@ -7,10 +7,13 @@ Sitio de [Delicias MB](https://github.com/DeliciasMB), panificados artesanales p
 - `index.html`: portada, beneficios, familias de productos, catálogo, cómo trabajamos y contacto. Es una vidriera: no se vende ni se arman pedidos desde el sitio; el contacto es por WhatsApp.
 - `assets/catalogo.js`: **lista de productos**. Para sumar uno, agregá una línea en `productos` (ver el comentario al inicio). Para sumarle foto, subila a `assets/productos/` y poné la ruta en `foto`.
 - `assets/vidriera.js`: arma las familias, la cinta y el catálogo con filtros a partir de `catalogo.js`.
+- `assets/instagram.js` + `assets/instagram/`: publicaciones que se muestran en "Seguinos en Instagram" (copia tomada el 01/12/2026; para sumar una, ver el comentario del archivo).
+- `assets/productos/`: fotos de producto y de familias, tomadas del Instagram de Delicias MB.
 - `assets/site.css`: estilos con los tokens de marca (ver `DeliciasMB/.github-private/marca`).
 
 ## Pendiente
 
 - Contratar `deliciasmb.com.ar` y agregar el archivo `CNAME` con `www.deliciasmb.com.ar`.
-- Fotos de producto (hoy se ve un recuadro con el nombre).
+- Fotos de los productos que todavía no tienen (facturitas, bizcochos, palmeritas, matera, cremona, sacramentos, pastafrolas de batata y dulce de leche, trenza con crema pastelera, budín).
+- Decidir si la sección de Instagram se actualiza sola (API de Instagram o widget) o a mano.
 - Confirmar con Yamila y Delfina las descripciones cortas de cada producto.

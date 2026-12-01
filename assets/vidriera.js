@@ -25,7 +25,9 @@
         el("p", { class: "cat-list" }, incluye),
         el("button", { class: "btn btn-light", type: "button", onclick: () => { setFiltro(key); $("#catalogo").scrollIntoView(); } }, "Ver productos")
       ),
-      el("div", { class: "cat-art", "aria-hidden": "true" }, medialuna())
+      f.foto
+        ? el("div", { class: "cat-photo", "aria-hidden": "true" }, el("img", { src: f.foto, alt: "", width: "500", height: "500", loading: "lazy" }))
+        : el("div", { class: "cat-art", "aria-hidden": "true" }, medialuna())
     ));
   }
 
@@ -64,4 +66,14 @@
       )));
   }
   setFiltro("todos");
+
+  // Instagram: grilla con las publicaciones guardadas en assets/instagram.js
+  const ig = window.INSTAGRAM, grid = $("#ig-grid");
+  if (ig && grid) {
+    grid.replaceChildren(...ig.posts.map((p) => el("li", {},
+      el("a", { href: `https://www.instagram.com/${ig.usuario}/${p.tipo}/${p.codigo}/`, target: "_blank", rel: "noopener", class: p.tipo === "reel" ? "is-reel" : "" },
+        el("img", { src: `assets/instagram/${p.codigo}.jpg`, alt: p.alt, width: "600", height: "600", loading: "lazy" })
+      )
+    )));
+  }
 })();
