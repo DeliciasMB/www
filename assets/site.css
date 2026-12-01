@@ -260,6 +260,25 @@ h2 { font-size: clamp(1.9rem, 4.2vw, 2.8rem); line-height: 1.08; }
 .steps h3 { font-size: 1.35rem; }
 .steps p { margin-top: 6px; color: var(--cacao-70); max-width: 30ch; }
 
+/* Habilitación bromatológica */
+.habilitacion { background: var(--papel); border-block: 1px solid var(--linea); }
+.hab-inner {
+  width: 100%; max-width: var(--ancho); margin-inline: auto; padding: clamp(48px, 7vw, 80px) var(--gutter);
+  display: grid; gap: 28px 48px; align-items: center;
+}
+@media (min-width: 760px) { .hab-inner { grid-template-columns: auto 1fr; } }
+.hab-qr {
+  justify-self: center;
+  display: block; width: 220px; padding: 14px;
+  background: #fff; border-radius: 20px;
+  border: 2px solid var(--masa);
+  box-shadow: 0 0 0 8px var(--manteca);
+}
+.hab-qr img { display: block; width: 100%; height: auto; }
+.hab-text .btn { margin-top: 24px; }
+.hab-note { margin-top: 14px; font-size: .92rem; color: var(--cacao-70); }
+.foot a { color: var(--cacao-70); }
+
 /* Instagram */
 .social { padding-block: clamp(56px, 8vw, 96px); border-top: 1px solid var(--linea); }
 .social-head { display: flex; flex-wrap: wrap; align-items: flex-end; justify-content: space-between; gap: 20px; }

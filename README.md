@@ -9,6 +9,7 @@ Sitio de [Delicias MB](https://github.com/DeliciasMB), panificados artesanales p
 - `assets/vidriera.js`: arma las familias, la cinta y el catálogo con filtros a partir de `catalogo.js`.
 - `assets/instagram.js` + `assets/instagram/`: publicaciones que se muestran en "Seguinos en Instagram" (copia tomada el 01/12/2026; para sumar una, ver el comentario del archivo).
 - `assets/productos/`: fotos de producto y de familias, tomadas del Instagram de Delicias MB.
+- `assets/bromatologia-qr.svg`: QR al registro de Delicias MB en Bromatología de la Municipalidad de 9 de Julio (el mismo de las etiquetas): https://apps.9dejulio.gov.ar/bromatologia/insp1.php/?id=60&id2=4
 - `assets/site.css`: estilos con los tokens de marca (ver `DeliciasMB/.github-private/marca`).
 
 ## Pendiente
