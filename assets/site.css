@@ -29,7 +29,6 @@ body {
   line-height: 1.6;
   overflow-x: hidden;
 }
-body.has-cart { padding-bottom: 84px; }
 img { max-width: 100%; }
 h1, h2, h3 { font-family: var(--serif); font-weight: 400; margin: 0; text-wrap: balance; }
 p { margin: 0; }
@@ -53,7 +52,6 @@ h2 { font-size: clamp(1.9rem, 4.2vw, 2.8rem); line-height: 1.08; }
   transition: background-color .2s, color .2s;
 }
 .btn:hover { background: #6f1a2a; }
-.btn:disabled { opacity: .45; cursor: not-allowed; }
 .btn-small { min-height: 42px; padding: 8px 18px; font-size: .95rem; }
 .btn-light { background: var(--papel); color: var(--membrillo); }
 .btn-light:hover { background: #fff; }
@@ -209,8 +207,6 @@ h2 { font-size: clamp(1.9rem, 4.2vw, 2.8rem); line-height: 1.08; }
   .prod-fam { display: none; }
   .prod h3 { font-size: 1.05rem; }
   .prod-det { font-size: .85rem; }
-  .stepper button { width: 38px; height: 40px; }
-  .stepper, .prod-action .add { min-height: 40px; }
 }
 .prod {
   display: flex; flex-direction: column;
@@ -233,69 +229,7 @@ h2 { font-size: clamp(1.9rem, 4.2vw, 2.8rem); line-height: 1.08; }
 .prod-fam { font-size: .8rem; font-weight: 600; color: var(--horno); }
 .prod h3 { font-size: 1.25rem; line-height: 1.2; }
 .prod-det { font-size: .93rem; color: var(--cacao-70); }
-.prod-action { margin-top: auto; padding-top: 14px; }
-.prod-action .add { width: 100%; min-height: 44px; }
 
-.stepper {
-  display: flex; align-items: center; justify-content: space-between;
-  min-height: 44px; border-radius: 999px;
-  background: var(--manteca); border: 1.5px solid var(--membrillo);
-}
-.stepper button {
-  width: 44px; height: 44px; border: 0; border-radius: 50%;
-  background: transparent; color: var(--membrillo);
-  font-size: 1.4rem; line-height: 1; font-weight: 600;
-}
-.stepper button:hover { background: rgba(142, 34, 54, .1); }
-.stepper output { min-width: 2ch; text-align: center; font-weight: 700; font-size: 1.05rem; }
-
-/* Barra fija del pedido */
-.cartbar {
-  position: fixed; left: 50%; bottom: 14px; z-index: 30;
-  transform: translateX(-50%);
-  width: min(calc(100% - 24px), 560px);
-  display: flex; align-items: center; justify-content: space-between; gap: 12px;
-  padding: 10px 10px 10px 22px;
-  border-radius: 999px;
-  background: var(--cacao); color: var(--manteca);
-  box-shadow: 0 16px 40px -12px rgba(46, 28, 21, .6);
-  font-weight: 600;
-}
-.cartbar[hidden] { display: none; }
-.cartbar .btn { min-height: 44px; }
-
-.cart {
-  width: min(calc(100% - 24px), 520px); max-height: calc(100% - 24px);
-  padding: 0; border: 0; border-radius: 24px;
-  background: var(--papel); color: var(--cacao);
-  box-shadow: 0 30px 80px -20px rgba(0, 0, 0, .5);
-}
-.cart::backdrop { background: rgba(46, 28, 21, .55); }
-.cart-inner { display: flex; flex-direction: column; gap: 16px; padding: 24px; }
-.cart-head { display: flex; align-items: center; justify-content: space-between; }
-.cart-head h2 { font-size: 1.8rem; }
-.icon-btn {
-  width: 44px; height: 44px; border: 0; border-radius: 50%;
-  background: var(--manteca); font-size: 1.6rem; line-height: 1;
-}
-.cart-list { list-style: none; margin: 0; padding: 0; border-top: 1px solid var(--linea); }
-.cart-list li {
-  display: flex; align-items: center; justify-content: space-between; gap: 12px;
-  padding: 10px 0; border-bottom: 1px solid var(--linea);
-}
-.cart-list li > span { font-weight: 600; }
-.cart-list .stepper { width: 140px; }
-.cart-empty { color: var(--cacao-70); }
-.field { display: flex; flex-direction: column; gap: 6px; font-weight: 600; font-size: .95rem; }
-.field input, .field textarea {
-  font: inherit; font-weight: 400;
-  padding: 12px 14px;
-  border: 1.5px solid var(--linea); border-radius: 12px;
-  background: #fff; color: var(--cacao);
-}
-.field input:focus, .field textarea:focus { outline: none; border-color: var(--membrillo); }
-.cart-send-label { font-weight: 600; font-size: .95rem; }
-.cart-send { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
 
 /* Cómo trabajamos */
 .route { padding-block: clamp(56px, 8vw, 96px); border-top: 1px solid var(--linea); }
@@ -354,7 +288,6 @@ h2 { font-size: clamp(1.9rem, 4.2vw, 2.8rem); line-height: 1.08; }
   .brand-word { font-size: 1.75rem; }
   .brand-mark { width: 38px; height: 38px; }
   .stamp { width: 7rem; font-size: .8rem; }
-  .cartbar { padding-left: 16px; font-size: .9rem; }
 }
 
 @media (prefers-reduced-motion: reduce) {

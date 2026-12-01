@@ -4,13 +4,13 @@ Sitio de [Delicias MB](https://github.com/DeliciasMB), panificados artesanales p
 
 ## Cómo funciona
 
-- `index.html`: portada, beneficios, familias de productos, catálogo para armar el pedido, cómo trabajamos y contacto.
+- `index.html`: portada, beneficios, familias de productos, catálogo, cómo trabajamos y contacto. Es una vidriera: no se vende ni se arman pedidos desde el sitio; el contacto es por WhatsApp.
 - `assets/catalogo.js`: **lista de productos**. Para sumar uno, agregá una línea en `productos` (ver el comentario al inicio). Para sumarle foto, subila a `assets/productos/` y poné la ruta en `foto`.
-- `assets/pedido.js`: arma el pedido (cantidades, nombre del comercio, aclaraciones) y abre WhatsApp con el mensaje escrito, para Yamila o Delfina. No hay carrito ni pagos: el pedido queda guardado solo en el navegador de quien lo arma.
+- `assets/vidriera.js`: arma las familias, la cinta y el catálogo con filtros a partir de `catalogo.js`.
 - `assets/site.css`: estilos con los tokens de marca (ver `DeliciasMB/.github-private/marca`).
 
 ## Pendiente
 
 - Contratar `deliciasmb.com.ar` y agregar el archivo `CNAME` con `www.deliciasmb.com.ar`.
 - Fotos de producto (hoy se ve un recuadro con el nombre).
-- Confirmar con Yamila y Delfina las descripciones cortas de cada producto y cómo se piden (docena, unidad, bolsa).
+- Confirmar con Yamila y Delfina las descripciones cortas de cada producto.

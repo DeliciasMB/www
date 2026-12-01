@@ -4,11 +4,11 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width,initial-scale=1">
   <title>Delicias MB · Panificados para comercios en 9 de Julio</title>
-  <meta name="description" content="Medialunas, facturitas, bizcochos, pastafrolas, trenzas, roscas y pan dulce artesanales, horneados en 9 de Julio (Buenos Aires) para comercios, kioscos y cafeterías. Armá tu pedido y mandalo por WhatsApp.">
+  <meta name="description" content="Medialunas, facturitas, bizcochos, pastafrolas, trenzas, roscas y pan dulce artesanales, horneados en 9 de Julio (Buenos Aires) para comercios, kioscos y cafeterías. Conocé lo que horneamos.">
   <meta name="theme-color" content="#8E2236">
   <link rel="canonical" href="https://www.deliciasmb.com.ar/">
   <meta property="og:title" content="Delicias MB · Panificados para comercios">
-  <meta property="og:description" content="Armá tu pedido de medialunas, pastafrolas, trenzas y más. 9 de Julio, Buenos Aires.">
+  <meta property="og:description" content="Medialunas, pastafrolas, trenzas, roscas y pan dulce para comercios. 9 de Julio, Buenos Aires.">
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://www.deliciasmb.com.ar/">
   <meta property="og:image" content="https://www.deliciasmb.com.ar/assets/logo.png">
@@ -44,7 +44,7 @@
         <a href="#como-trabajamos">Cómo trabajamos</a>
         <a href="#contacto">Contacto</a>
       </nav>
-      <a class="btn btn-small" href="#pedido">Armar mi pedido</a>
+      <a class="btn btn-small" href="#contacto">Contactanos</a>
     </div>
   </header>
 
@@ -53,10 +53,10 @@
       <div class="hero-inner">
         <div class="hero-text">
           <h1>Panificados artesanales para tu comercio</h1>
-          <p class="lead">Medialunas, facturitas, pastafrolas, trenzas y pan dulce horneados en 9 de Julio. Elegí lo que necesitás, armá tu pedido y nos llega por WhatsApp.</p>
+          <p class="lead">Medialunas, facturitas, pastafrolas, trenzas y pan dulce horneados en 9 de Julio. Repartimos cada mañana a comercios, kioscos y cafeterías.</p>
           <div class="actions">
-            <a class="btn btn-light" href="#pedido">Armar mi pedido</a>
-            <a class="btn btn-ghost" href="#categorias">Ver productos</a>
+            <a class="btn btn-light" href="#catalogo">Ver productos</a>
+            <a class="btn btn-ghost" href="#contacto">Contactanos</a>
           </div>
         </div>
         <div class="badge-wrap" aria-hidden="true">
@@ -85,7 +85,7 @@
       </li>
       <li>
         <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20l1.3-3.9A8 8 0 1 1 8 19z"/></svg>
-        <div><strong>Pedidos por WhatsApp</strong><span>Con Yamila o con Delfina, como te quede más cómodo.</span></div>
+        <div><strong>Atención por WhatsApp</strong><span>Con Yamila o con Delfina, como te quede más cómodo.</span></div>
       </li>
     </ul>
 
@@ -97,9 +97,9 @@
 
     <div class="ribbon" aria-hidden="true"><div class="ribbon-track" id="ribbon"></div></div>
 
-    <section class="shop" id="pedido" aria-labelledby="t-pedido">
-      <h2 id="t-pedido">Armá tu pedido</h2>
-      <p class="section-lead">Sumá los productos y las cantidades. Al final elegís a quién mandárselo y se abre WhatsApp con el pedido escrito.</p>
+    <section class="shop" id="catalogo" aria-labelledby="t-catalogo">
+      <h2 id="t-catalogo">Todo lo que horneamos</h2>
+      <p class="section-lead">Cada producto sale embolsado y con nuestra etiqueta, listo para poner en la vitrina. Si te interesa alguno para tu comercio, escribinos.</p>
       <div class="filters" role="group" aria-label="Filtrar por familia" id="filters"></div>
       <ul class="products" id="products"></ul>
     </section>
@@ -107,7 +107,7 @@
     <section class="route" id="como-trabajamos" aria-labelledby="t-reparto">
       <h2 id="t-reparto">Cómo te llega el pedido</h2>
       <ol class="steps">
-        <li><h3>Armás el pedido</h3><p>Acá en la página o escribiéndonos directo por WhatsApp.</p></li>
+        <li><h3>Nos escribís</h3><p>Por WhatsApp, con lo que necesitás y la dirección de tu comercio.</p></li>
         <li><h3>Horneamos</h3><p>Todo se hace de madrugada, el mismo día que lo vendés.</p></li>
         <li><h3>Lo llevamos</h3><p>Pasamos por tu comercio en el reparto de la mañana.</p></li>
       </ol>
@@ -138,37 +138,8 @@
     <span>© <span id="year">2026</span></span>
   </footer>
 
-  <!-- Barra del pedido: aparece cuando hay productos -->
-  <div class="cartbar" id="cartbar" hidden>
-    <span id="cartbar-count"></span>
-    <button class="btn btn-light" type="button" id="cartbar-open">Revisar y enviar</button>
-  </div>
-
-  <dialog class="cart" id="cart" aria-labelledby="t-cart">
-    <div class="cart-inner">
-      <div class="cart-head">
-        <h2 id="t-cart">Tu pedido</h2>
-        <button class="icon-btn" type="button" id="cart-close" aria-label="Cerrar">×</button>
-      </div>
-      <ul class="cart-list" id="cart-list"></ul>
-      <label class="field">
-        <span>Nombre del comercio</span>
-        <input type="text" id="cart-shop" autocomplete="organization" placeholder="Ej.: Kiosco La Esquina">
-      </label>
-      <label class="field">
-        <span>Aclaraciones</span>
-        <textarea id="cart-notes" rows="3" placeholder="Docenas o unidades, día de entrega, dirección…"></textarea>
-      </label>
-      <p class="cart-send-label">Enviar por WhatsApp a</p>
-      <div class="cart-send">
-        <button class="btn" type="button" data-to="5492317533714">Yamila</button>
-        <button class="btn" type="button" data-to="5492317526901">Delfina</button>
-      </div>
-    </div>
-  </dialog>
-
   <script src="assets/catalogo.js"></script>
-  <script src="assets/pedido.js"></script>
+  <script src="assets/vidriera.js"></script>
   <script>document.getElementById("year").textContent = new Date().getFullYear();</script>
 </body>
 </html>
