@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 64" fill="#E2A07D" stroke="#FBF2CC" stroke-width="3" stroke-linejoin="round">
+  <!-- Medialuna del logo: cinco gajos, las puntas más bajas -->
+  <rect x="4" y="30" width="26" height="28" rx="13" transform="rotate(-14 17 44)"/>
+  <rect x="90" y="30" width="26" height="28" rx="13" transform="rotate(14 103 44)"/>
+  <rect x="22" y="15" width="26" height="45" rx="13" transform="rotate(-6 35 37)"/>
+  <rect x="72" y="15" width="26" height="45" rx="13" transform="rotate(6 85 37)"/>
+  <rect x="45" y="4" width="30" height="57" rx="15"/>
+</svg>
