@@ -198,16 +198,6 @@ h2 { font-size: clamp(1.9rem, 4.2vw, 2.8rem); line-height: 1.08; }
   display: grid; gap: 20px;
   grid-template-columns: repeat(auto-fill, minmax(min(100%, 240px), 1fr));
 }
-@media (max-width: 560px) {
-  .products { grid-template-columns: 1fr 1fr; gap: 12px; }
-  .prod { border-radius: 16px; }
-  .prod-ph span { font-size: 1.4rem; }
-  .prod-ph img { width: 40px; }
-  .prod-body { padding: 12px 12px 14px; }
-  .prod-fam { display: none; }
-  .prod h3 { font-size: 1.05rem; }
-  .prod-det { font-size: .85rem; }
-}
 .prod {
   display: flex; flex-direction: column;
   border-radius: 20px; overflow: hidden;
@@ -294,4 +284,16 @@ h2 { font-size: clamp(1.9rem, 4.2vw, 2.8rem); line-height: 1.08; }
   html { scroll-behavior: auto; }
   .badge { animation: none; }
   .ribbon-track { animation: none; }
+}
+
+/* Catálogo en celular: dos columnas */
+@media (max-width: 560px) {
+  .products { grid-template-columns: 1fr 1fr; gap: 12px; }
+  .prod { border-radius: 16px; }
+  .prod-ph span { font-size: 1.4rem; }
+  .prod-ph img { width: 40px; }
+  .prod-body { padding: 12px 12px 14px; }
+  .prod-fam { display: none; }
+  .prod h3 { font-size: 1.05rem; }
+  .prod-det { font-size: .85rem; }
 }
