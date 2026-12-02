@@ -12,20 +12,17 @@ window.CATALOGO = {
     facturas: {
       nombre: "Facturas y bizcochos",
       detalle: "Para el mostrador de la mañana y para acompañar el mate.",
-      color: "membrillo",
-      foto: "assets/productos/familia-facturas.jpg"
+      color: "membrillo"
     },
     pastafrolas: {
       nombre: "Pastafrolas",
       detalle: "Enteras, con el enrejado de siempre y tres dulces para elegir.",
-      color: "masa",
-      foto: "assets/productos/familia-pastafrolas.jpg"
+      color: "masa"
     },
     panes: {
       nombre: "Panes dulces y budines",
       detalle: "Trenzas, roscas, pan dulce y budín, para vender enteros.",
-      color: "cacao",
-      foto: "assets/productos/familia-panes.jpg"
+      color: "cacao"
     }
   },
 

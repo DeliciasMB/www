@@ -1,4 +1,4 @@
-// Arma la vidriera a partir de assets/catalogo.js: familias, cinta y catálogo con filtros.
+// Arma la vidriera a partir de assets/catalogo.js: cinta y catálogo con filtros.
 (() => {
   const { familias, productos } = window.CATALOGO;
   const $ = (s) => document.querySelector(s);
@@ -13,23 +13,6 @@
     return n;
   };
   const medialuna = () => el("img", { src: "assets/medialuna.svg", alt: "", width: "60", height: "32" });
-
-  // Familias
-  const catGrid = $("#cat-grid");
-  for (const [key, f] of Object.entries(familias)) {
-    const incluye = productos.filter((p) => p.familia === key).map((p) => p.nombre).join(", ");
-    catGrid.append(el("article", { class: `cat cat-${f.color}` },
-      el("div", { class: "cat-text" },
-        el("h3", {}, f.nombre),
-        el("p", {}, f.detalle),
-        el("p", { class: "cat-list" }, incluye),
-        el("button", { class: "btn btn-light", type: "button", onclick: () => { setFiltro(key); $("#catalogo").scrollIntoView(); } }, "Ver productos")
-      ),
-      f.foto
-        ? el("div", { class: "cat-photo", "aria-hidden": "true" }, el("img", { src: f.foto, alt: "", width: "500", height: "500", loading: "lazy" }))
-        : el("div", { class: "cat-art", "aria-hidden": "true" }, medialuna())
-    ));
-  }
 
   // Cinta con los nombres
   const tira = () => {
