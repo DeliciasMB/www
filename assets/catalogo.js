@@ -1,48 +1,52 @@
 /*
   Catálogo de Delicias MB.
   Para sumar un producto, agregá una línea en "productos" con:
-    id:     identificador sin espacios ni tildes
-    nombre: como se ve en la página y en el WhatsApp
-    familia: una de las claves de "familias"
+    id:      identificador sin espacios ni tildes
+    nombre:  como se ve en la página
+    familia: una de las claves de "familias" (es el filtro donde aparece)
     detalle: frase corta (opcional)
-    foto:   ruta a la foto, ej. "assets/productos/medialunas.jpg" (opcional; sin foto se ve un recuadro con el nombre)
+    foto:    ruta a la foto, ej. "assets/productos/medialunas.jpg" (opcional; sin foto se ve un recuadro con el nombre)
+  La cantidad de productos de cada filtro se cuenta sola.
 */
 window.CATALOGO = {
   familias: {
-    facturas: {
-      nombre: "Facturas y bizcochos",
-      detalle: "Para el mostrador de la mañana y para acompañar el mate.",
-      color: "membrillo"
-    },
-    pastafrolas: {
-      nombre: "Pastafrolas",
-      detalle: "Enteras, con el enrejado de siempre y tres dulces para elegir.",
-      color: "masa"
-    },
-    panes: {
-      nombre: "Panes dulces y budines",
-      detalle: "Trenzas, roscas, pan dulce y budín, para vender enteros.",
-      color: "cacao"
-    }
+    facturas:    { nombre: "Facturas",          color: "membrillo" },
+    pastafrolas: { nombre: "Pastafrolas",       color: "masa" },
+    bizcochos:   { nombre: "Bizcochos",         color: "cacao" },
+    materas:     { nombre: "Materas",           color: "membrillo" },
+    salado:      { nombre: "Salado",            color: "masa" },
+    budines:     { nombre: "Budines",           color: "cacao" },
+    pandulce:    { nombre: "Pan dulce",         color: "membrillo" },
+    roscas:      { nombre: "Roscas y trenzas",  color: "masa" }
   },
 
   productos: [
-    { id: "medialunas",          nombre: "Medialunas",                     familia: "facturas",    detalle: "Doradas, para el café de la mañana.", foto: "assets/productos/medialunas.jpg" },
-    { id: "facturitas",          nombre: "Facturitas",                     familia: "facturas",    detalle: "Surtidas y en tamaño chico." },
-    { id: "bizcochos",           nombre: "Bizcochos",                      familia: "facturas",    detalle: "Para acompañar el mate." },
-    { id: "palmeritas",          nombre: "Palmeritas",                     familia: "facturas",    detalle: "Hojaldre crocante y acaramelado." },
-    { id: "matera",              nombre: "Matera",                         familia: "facturas",    detalle: "Clásica de panadería para la merienda." },
-    { id: "cremona",             nombre: "Cremona",                        familia: "facturas",    detalle: "Hojaldrada, para cortar y compartir." },
-    { id: "sacramentos",         nombre: "Sacramentos",                    familia: "facturas",    detalle: "La factura de siempre." },
+    { id: "facturitas",           nombre: "Facturitas",                          familia: "facturas",    detalle: "Surtidas y en tamaño chico." },
+    { id: "medialunas",           nombre: "Medialunas",                          familia: "facturas",    detalle: "Doradas, para el café de la mañana.", foto: "assets/productos/medialunas.jpg" },
 
-    { id: "pastafrola-membrillo", nombre: "Pastafrola de membrillo",       familia: "pastafrolas", detalle: "La clásica.", foto: "assets/productos/pastafrola-membrillo.jpg" },
-    { id: "pastafrola-batata",    nombre: "Pastafrola de batata",          familia: "pastafrolas", detalle: "Con dulce de batata." },
-    { id: "pastafrola-ddl",       nombre: "Pastafrola de dulce de leche",  familia: "pastafrolas", detalle: "Con dulce de leche." },
+    { id: "pastafrola-membrillo", nombre: "Pastafrola de membrillo",             familia: "pastafrolas", detalle: "La clásica.", foto: "assets/productos/pastafrola-membrillo.jpg" },
+    { id: "pastafrola-ddl",       nombre: "Pastafrola de dulce de leche",        familia: "pastafrolas" },
+    { id: "pastafrola-batata",    nombre: "Pastafrola de batata",                familia: "pastafrolas" },
 
-    { id: "trenza-pastelera",    nombre: "Trenza con crema pastelera",     familia: "panes",       detalle: "Rellena de crema pastelera." },
-    { id: "trenza",              nombre: "Trenza",                         familia: "panes",       detalle: "Masa dulce trenzada.", foto: "assets/productos/trenza.jpg" },
-    { id: "rosca",               nombre: "Rosca",                          familia: "panes",       detalle: "Masa dulce en forma de rosca.", foto: "assets/productos/rosca.jpg" },
-    { id: "pan-dulce",           nombre: "Pan dulce",                      familia: "panes",       detalle: "Con frutas y bañado en chocolate.", foto: "assets/productos/pan-dulce.jpg" },
-    { id: "budin",               nombre: "Budín",                          familia: "panes",       detalle: "Entero, listo para vender." }
+    { id: "palmeritas",           nombre: "Palmeritas",                          familia: "bizcochos",   detalle: "Hojaldre crocante y acaramelado." },
+    { id: "bizcochos",            nombre: "Bizcochos",                           familia: "bizcochos",   detalle: "Para acompañar el mate." },
+
+    { id: "matera-chips",         nombre: "Torta matera con chips de chocolate", familia: "materas" },
+    { id: "matera-marmolada",     nombre: "Torta matera marmolada",              familia: "materas" },
+    { id: "matera-vainilla",      nombre: "Torta matera de vainilla",            familia: "materas" },
+
+    { id: "sacramentos",          nombre: "Sacramentos",                         familia: "salado" },
+    { id: "cremona",              nombre: "Cremona",                             familia: "salado",      detalle: "Hojaldrada, para cortar y compartir." },
+
+    { id: "budin-marmolado",      nombre: "Budín marmolado",                     familia: "budines" },
+    { id: "budin-chips",          nombre: "Budín con chips de chocolate",        familia: "budines" },
+
+    { id: "pan-dulce",            nombre: "Pan dulce con frutas",                familia: "pandulce",    foto: "assets/productos/pan-dulce.jpg" },
+
+    { id: "rosca-pascua",         nombre: "Rosca de Pascua",                     familia: "roscas" },
+    { id: "rosca-ddl",            nombre: "Rosca con dulce de leche",            familia: "roscas",      foto: "assets/productos/rosca.jpg" },
+    { id: "trenza",               nombre: "Trenza clásica",                      familia: "roscas",      foto: "assets/productos/trenza.jpg" },
+    { id: "trenza-ddl",           nombre: "Trenza con dulce de leche",           familia: "roscas" },
+    { id: "trenza-pastelera",     nombre: "Trenza con crema pastelera",          familia: "roscas" }
   ]
 };

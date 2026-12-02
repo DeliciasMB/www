@@ -166,6 +166,13 @@ h2 { font-size: clamp(1.9rem, 4.2vw, 2.8rem); line-height: 1.08; }
 }
 .chip:hover { border-color: var(--membrillo); }
 .chip[aria-pressed="true"] { background: var(--cacao); border-color: var(--cacao); color: var(--manteca); }
+.chip { display: inline-flex; align-items: center; gap: 8px; }
+.chip-n {
+  min-width: 24px; padding: 1px 7px; border-radius: 999px;
+  background: var(--manteca); color: var(--cacao);
+  font-size: .8rem; font-weight: 700; text-align: center;
+}
+.chip[aria-pressed="true"] .chip-n { background: var(--masa); color: var(--cacao); }
 
 .products {
   list-style: none; margin: 28px 0 0; padding: 0;

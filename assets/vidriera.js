@@ -25,8 +25,11 @@
   // Filtros
   const filters = $("#filters");
   const opciones = [["todos", "Todos"], ...Object.entries(familias).map(([k, f]) => [k, f.nombre])];
+  const cuantos = (k) => productos.filter((p) => k === "todos" || p.familia === k).length;
   for (const [k, label] of opciones) {
-    filters.append(el("button", { type: "button", class: "chip", "data-f": k, onclick: () => setFiltro(k) }, label));
+    const n = cuantos(k);
+    filters.append(el("button", { type: "button", class: "chip", "data-f": k, onclick: () => setFiltro(k), "aria-label": `${label}, ${n} ${n === 1 ? "producto" : "productos"}` },
+      label, el("span", { class: "chip-n", "aria-hidden": "true" }, String(n))));
   }
 
   // Catálogo
