@@ -1,6 +1,6 @@
 # deliciasmb.com.ar
 
-Sitio de [Delicias MB](https://github.com/DeliciasMB), panificados artesanales para comercios en 9 de Julio (Buenos Aires). Se publica con GitHub Pages en https://deliciasmb.github.io/www/ hasta que esté el dominio.
+Sitio de [Delicias MB](https://github.com/DeliciasMB), panificados artesanales para comercios en 9 de Julio (Buenos Aires). Se publica con GitHub Pages en https://deliciasmb.com.ar (el archivo `CNAME`; `www.deliciasmb.com.ar` y `deliciasmb.github.io/www` redirigen ahí). DNS en Cloudflare.
 
 ## Cómo funciona
 
@@ -14,7 +14,6 @@ Sitio de [Delicias MB](https://github.com/DeliciasMB), panificados artesanales p
 
 ## Pendiente
 
-- Contratar `deliciasmb.com.ar` y agregar el archivo `CNAME` con `www.deliciasmb.com.ar`.
 - Fotos de los productos que todavía no tienen (facturitas, bizcochos, palmeritas, matera, cremona, sacramentos, pastafrolas de batata y dulce de leche, trenza con crema pastelera, budín).
 - Decidir si la sección de Instagram se actualiza sola (API de Instagram o widget) o a mano.
 - Confirmar con Yamila y Delfina las descripciones cortas de cada producto.
